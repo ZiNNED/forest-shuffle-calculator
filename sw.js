@@ -1,23 +1,24 @@
 // Forest Shuffle Calculator — Service Worker
-const CACHE_VERSION = 'v197';
+const CACHE_VERSION = 'v198';
 const CACHE_NAME = 'forest-calc-' + CACHE_VERSION;
 
 const PRECACHE_URLS = [
   '/',
   '/index.html',
-  '/i18n/en.js?v=197',
-  '/i18n/nl.js?v=197',
-  '/i18n/pl.js?v=197',
-  '/app.js?v=197',
-  '/cards-forest.js?v=197',
-  '/cards-dartmoor.js?v=197',
-  '/style.css?v=197',
+  '/i18n/en.js?v=198',
+  '/i18n/nl.js?v=198',
+  '/i18n/pl.js?v=198',
+  '/app.js?v=198',
+  '/cards-forest.js?v=198',
+  '/cards-dartmoor.js?v=198',
+  '/style.css?v=198',
   '/manifest.json',
   '/assets/icon-192.png',
   '/assets/icon-512.png',
   '/_headers',
   '/assets/symbols/alpine.png',
   '/assets/symbols/woodlandEdge.png',
+  '/assets/symbols/exmoor.png',
 ];
 
 // Install: pre-cache all static assets
